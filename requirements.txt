@@ -1,0 +1,6 @@
+pypdf
+httpx
+reflex[db]==0.9.2
+google-generativeai
+google-genai
+boto3

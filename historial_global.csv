@@ -1,0 +1,13 @@
+NombreDeUsuario,Ciudad,FechaHora,Temperatura_C,Condicion_Clima,Humedad_Porcentaje,Viento_kmh
+Tiziana,Buenos Aires,2026-05-25 23:17:33,12.9,Cielo despejado,91,2.2
+mimi,Puerto Príncipe,2026-05-25 23:17:45,28.4,Cielo despejado,62,17.6
+mimi,Hawaii,2026-05-25 23:17:55,29.9,Tormenta eléctrica,81,18.2
+Tiziana,Tokio,2026-05-25 23:17:59,19.7,Parcialmente nublado,87,1.8
+cebollita07,Argel,2026-05-25 23:18:09,18.7,Niebla,96,1.8
+cebollita07,Managua,2026-05-25 23:18:20,32.2,Nublado,55,18.1
+theoj,Madrid,2026-05-25 23:18:22,21.7,Mayormente despejado,30,5.9
+mimi,Honolulu,2026-05-25 23:18:23,27.0,Mayormente despejado,49,21.8
+mimi,Pionyang,2026-05-25 23:18:31,17.9,Llovizna ligera,97,2.1
+Tiziana,Sofía,2026-05-25 23:18:36,16.2,Cielo despejado,62,6.1
+mimi,Coronel Pringles,2026-05-25 23:18:49,8.0,Cielo despejado,85,8.4
+cebollita07,Teotihuacán de Arista,2026-05-25 23:18:52,18.5,Llovizna moderada,62,14.9
